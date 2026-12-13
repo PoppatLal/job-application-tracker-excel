@@ -1,0 +1,11 @@
+Copyright © 2026 Kartik Kumar. All rights reserved.
+
+This project is made available for personal, non-commercial use.
+
+You may download and modify the Excel workbooks for your own personal use.
+
+You may not redistribute, republish, sell, or commercially distribute the original or modified workbooks without prior written permission from the author.
+
+You may share a link to this repository to direct others to the original project.
+
+All rights not expressly granted above remain with the author.
