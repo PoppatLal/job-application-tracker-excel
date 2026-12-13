@@ -190,19 +190,20 @@ Screenshots
 
 ### Dashboard
 
-<!-- Add dashboard screenshot here -->
+<img width="1841" height="745" alt="image" src="https://github.com/user-attachments/assets/ac40a255-eb7d-4845-b796-c3f5595486a3" />
+
 
 ### Application Log
 
-<!-- Add application log screenshot here -->
+<img width="1841" height="745" alt="image" src="https://github.com/user-attachments/assets/32f287aa-18fe-4b6f-8f69-b0b7b6ae72dc" />
 
 ### Skill Gap Analyzer
 
-<!-- Add skill gap analyzer screenshot here -->
+<img width="1841" height="745" alt="image" src="https://github.com/user-attachments/assets/55181f38-fc1d-49a1-8838-38f3154e3b47" />
 
 ### Offer Comparator
 
-<!-- Add offer comparator screenshot here -->
+<img width="1841" height="745" alt="image" src="https://github.com/user-attachments/assets/a097bfca-5524-4a0c-ad57-b84898eec280" />
 
 Project Background
 ------------------
