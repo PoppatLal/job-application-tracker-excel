@@ -209,3 +209,5 @@ Project Background
 ------------------
 
 This project was developed as an independent exercise to strengthen practical Microsoft Excel skills and explore how spreadsheet automation, dashboard reporting and decision-support models can be combined into a usable tool.
+
+**If you find an issue or have suggestions for improving the workbook, feel free to open a GitHub issue.**
