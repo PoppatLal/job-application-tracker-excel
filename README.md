@@ -4,6 +4,7 @@ Excel Job Application Tracker & Career Decision Support System
 An Excel-based job search management system designed to help job seekers organise applications, monitor recruitment progress, identify skill gaps and compare job offers.
 
 The workbook combines application tracking, automated follow-up monitoring, dashboard reporting and weighted decision analysis in one place.
+<img width="1841" height="745" alt="image" src="https://github.com/user-attachments/assets/ac40a255-eb7d-4845-b796-c3f5595486a3" />
 
 Overview
 --------
